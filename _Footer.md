@@ -1,1 +1,1 @@
-_Copyright ©️ 2012-2025 Takayuki Kamiyama_
+_Copyright © 2012-2025 Takayuki Kamiyama_
